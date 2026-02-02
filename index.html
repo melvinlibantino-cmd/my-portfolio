@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Melvin | Web Developer</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: white;
+            scroll-behavior: smooth;
+        }
+
+        /* ===== NAVBAR ===== */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: #020617;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        nav h1 {
+            margin: 0;
+            font-size: 22px;
+            color: #38bdf8;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #22c55e;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .container {
+            display: flex;
+            min-height: 100vh;
+            padding-top: 80px;
+        }
+
+        .left {
+            flex: 1;
+            padding: 80px;
+        }
+
+        .left h2 {
+            font-size: 48px;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .left h3 {
+            font-weight: normal;
+            margin-bottom: 30px;
+        }
+
+        .left p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        button {
+            padding: 14px 30px;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            background-color: #22c55e;
+            color: black;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #16a34a;
+        }
+
+        .right {
+            flex: 1;
+            background-color: #020617;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .skills {
+            width: 80%;
+        }
+
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills li {
+            font-size: 20px;
+            margin: 18px 0;
+            display: flex;
+            align-items: center;
+        }
+
+        .check {
+            font-size: 24px;
+            margin-right: 15px;
+        }
+
+        /* ===== PROJECTS ===== */
+        .projects {
+            padding: 80px;
+            background-color: #020617;
+        }
+
+        .projects h2 {
+            font-size: 36px;
+            text-align: center;
+            margin-bottom: 50px;
+            color: #38bdf8;
+        }
+
+        .project-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .project {
+            background-color: #0f172a;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #1e293b;
+            transition: transform 0.2s;
+        }
+
+        .project:hover {
+            transform: translateY(-6px);
+        }
+
+        .project h3 {
+            margin-top: 0;
+            color: #22c55e;
+        }
+
+        /* ===== CONTACT ===== */
+        .contact {
+            padding: 80px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 36px;
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        /* ===== MOBILE ===== */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+
+            .left, .right {
+                padding: 40px 25px;
+            }
+
+            .left h2 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav>
+        <h1>Melvin</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== HOME ===== -->
+    <div id="home" class="container">
+
+        <div class="left">
+            <h2>Hi, I’m Melvin 👋</h2>
+            <h3>Aspiring Web Developer</h3>
+
+            <p>
+                I build websites using HTML, CSS, and JavaScript.
+                This is my personal portfolio website.
+            </p>
+
+            <button onclick="openContact()">Contact Me</button>
+        </div>
+
+        <div class="right">
+            <div class="skills">
+                <ul>
+                    <li><span class="check">✅</span>HTML & CSS</li>
+                    <li><span class="check">✅</span>JavaScript Basics</li>
+                    <li><span class="check">✅</span>Responsive Design</li>
+                    <li><span class="check">✅</span>Portfolio Website</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ===== PROJECTS ===== -->
+    <div id="projects" class="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-list">
+            <div class="project">
+                <h3>Personal Website</h3>
+                <p>My first portfolio website.</p>
+            </div>
+
+            <div class="project">
+                <h3>Checklist UI</h3>
+                <p>Dark themed interface with clean layout.</p>
+            </div>
+
+            <div class="project">
+                <h3>JavaScript Button</h3>
+                <p>Button that opens a contact link.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== CONTACT ===== -->
+    <div id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>Click the button below to reach me.</p>
+        <button onclick="openContact()">Open Facebook</button>
+    </div>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        function openContact() {
+            window.open("https://www.facebook.com/", "_blank");
+        }
+    </script>
+
+</body>
+</html>
